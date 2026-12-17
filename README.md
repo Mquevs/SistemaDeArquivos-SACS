@@ -1,6 +1,6 @@
 # SistemaDeArquivos-SACS
 
-Sistema de Arquivos Contíguo Simples
+SACS: Sistema de Arquivos Contíguo Simples
 
 Funcionalidades Implementadas:
 
